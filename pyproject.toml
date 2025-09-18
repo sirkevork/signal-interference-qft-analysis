@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signal-interference-qft-analysis"
+version = "0.1.0"
+description = "Classical FFT/IFFT signal interference filtering (880 Hz vs. 900 Hz) with an experimental Qiskit/PennyLane QFT appendix."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26.0,<3.0.0",
+    "matplotlib>=3.8.0,<4.0.0",
+]
+
+[project.optional-dependencies]
+quantum = [
+    "qiskit>=2.1.0,<3.0.0",
+    "pennylane>=0.38.0,<1.0.0",
+    "pylatexenc>=2.10",
+]
+dev = [
+    "pytest>=8.0.0",
+    "jupyter>=1.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

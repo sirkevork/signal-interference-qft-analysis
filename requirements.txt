@@ -1,0 +1,10 @@
+# Core classical DSP dependencies
+numpy>=1.26.0,<3.0.0
+matplotlib>=3.8.0,<4.0.0
+
+# Optional experimental quantum appendix dependencies
+# Note: Qiskit 2.1+ deprecates `qiskit.circuit.library.QFT` in favor of `QFTGate` / `synth_qft_full`.
+qiskit>=2.1.0,<3.0.0
+pennylane>=0.38.0,<1.0.0
+pylatexenc>=2.10
+jupyter>=1.0.0
